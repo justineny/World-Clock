@@ -1,63 +1,62 @@
 body {
-    background-color: antiquewhite;
+  background-color: antiquewhite;
 }
 
 .body-container {
-    background-color: white;
-    border-radius: 10px;
-    max-width: 600px;
-    margin: 50px auto;
-    padding: 20px;
-    box-shadow: 5px 5px 35px 0 rgba(80, 48, 48, 0.4);
+  background-color: white;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  box-shadow: 5px 5px 35px 0 rgba(80, 48, 48, 0.4);
 }
 
 h1 {
-    text-align: center;
-    font-size: 38px;
+  text-align: center;
+  font-size: 38px;
 }
 
 select {
-    width: 100%;
-    padding: 10px;
-    border-radius: 10px;
-    font-size: 16px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
 }
 
 .cities {
-    padding: 40px 10px;
+  padding: 40px 10px;
 }
 
 .city {
-    padding: 50px 10px;
-    border-bottom: 1px dotted rgb(201, 198, 198);
+  padding: 50px 10px;
+  border-bottom: 1px dotted rgb(201, 198, 198);
 }
 
 .city:last-child {
-    border: none;
+  border: none;
 }
 
 h2 {
-    font-size: 34px;
-    margin: 0;
+  font-size: 34px;
+  margin: 0;
 }
 
 .date-and-time {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
 
 .time {
-    font-size: 56px;
-    font-weight: bold;
-    line-height: 0;
+  font-size: 56px;
+  font-weight: bold;
+  line-height: 0;
 }
 
 .time small {
-    font-size: 24px;
-    font-weight: 200;
+  font-size: 24px;
+  font-weight: 200;
 }
 
-
 footer {
-    text-align: center;
+  text-align: center;
 }
