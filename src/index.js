@@ -34,7 +34,10 @@ function updateTime() {
 }
 
 function displayCity(event) {
-  let timeZones = event.target.value;
+    let timeZones = event.target.value;
+    if (timeZones === "current") {
+        timeZones = moment.tz.guess();
+    }
   let cityName = timeZones.replace("_", " ").split("/")[1];
   let time = moment().tz(timeZones);
   let allCities = document.querySelector(".cities");
