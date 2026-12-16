@@ -57,7 +57,7 @@ function displayCity(event) {
         <h2>${cityName}</h2>
         <div class="date-and-time"><span class="date">${time.format("MMMM Do, YYYY")}</span><span class="time">${time.format("h:mm:ss")}<small> ${time.format("A")}</small></span></div>
         </div>
-        <a href="/">Back</a>`;
+        <a href="index.html">Back</a>`;
 }
 
 updateTime();
