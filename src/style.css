@@ -60,3 +60,11 @@ h2 {
 footer {
   text-align: center;
 }
+
+footer a {
+  font-size: 18px;
+}
+
+footer a:hover {
+  text-decoration: none;
+}

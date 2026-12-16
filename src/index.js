@@ -8,7 +8,18 @@ function updateTime() {
     let nyDate = moment().tz("America/New_York");
     newYorkTime.innerHTML = nyTime.format("h:mm:ss [<small>]A[</small>]");
     newYorkDate.innerHTML = nyDate.format("MMMM Do, YYYY");
-  }
+    }
+    
+    //butler 
+    let london = document.querySelector("#london");
+    if (london) {
+      let londonTime = document.querySelector("#london .time");
+      let londonDate = document.querySelector("#london .date");
+      let lTime = moment().tz("Europe/London");
+      let lDate = moment().tz("Europe/London");
+      londonTime.innerHTML = lTime.format("h:mm:ss [<small>]A[</small>]");
+      londonDate.innerHTML = lDate.format("MMMM Do, YYYY");
+    }
 
   //chicago
   let chicago = document.querySelector("#chicago");
@@ -45,7 +56,8 @@ function displayCity(event) {
       <div class="city" id="new-york">
         <h2>${cityName}</h2>
         <div class="date-and-time"><span class="date">${time.format("MMMM Do, YYYY")}</span><span class="time">${time.format("h:mm:ss")}<small> ${time.format("A")}</small></span></div>
-        </div>`;
+        </div>
+        <a href="/">Back</a>`;
 }
 
 updateTime();
